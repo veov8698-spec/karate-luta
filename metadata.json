@@ -1,0 +1,8 @@
+{
+  "name": "Remix KARATE OURO",
+  "description": "Jogo de luta 3D Kyokushin Karate com modelos aprimorados, fisica de kimono e faixa, direcao artistica anime cinematografica, arena Houshi Onsen e 10 cutscenes de entrada.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
